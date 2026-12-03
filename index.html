@@ -548,13 +548,15 @@ fbq('track', 'PageView');
   <!-- Sub-headline: clarifies the offer and softly qualifies who it is for. -->
   <p class="subhead">For guys working full-time who want to look as strong as they are, whether you&#39;re in an office, on the tools or running your own business. A plan built around your schedule and your energy, so the results actually last.</p>
 
-  <!-- VSL video. Shows the thumbnail image; loadVSL() swaps in the real YouTube player on click. -->
+  <!-- VSL video, OFF FOR NOW (see "Put the VSL back" in AIGUIDE.md). Shows the thumbnail image;
+       loadVSL() swaps in the real YouTube player on click.
   <div class="video-wrap" id="vsl">
     <button class="video-facade" onclick="loadVSL()" aria-label="Play the video">
       <img src="Assets/youtube_thumb.jpg?v=4" alt="Watch the video" fetchpriority="high">
       <span class="play-btn"></span>
     </button>
   </div>
+  -->
 
   <!-- Booking quiz, a small decision tree. data-next on a step is where it goes next; data-next on
        an answer overrides that (this is the branching). data-a saves the answer under a shared name.
@@ -649,14 +651,14 @@ fbq('track', 'PageView');
 
       <div class="q-step" data-q="out" data-end hidden>
         <p class="q-title">Thanks for being honest.</p>
-        <p class="q-text">Coaching is probably not the right fit for you just yet. The free video on this page is the best place to start.</p>
-        <button class="cta" onclick="loadVSL(); document.getElementById('vsl').scrollIntoView({ behavior: 'smooth' });">WATCH THE FREE VIDEO</button>
+        <p class="q-text">Coaching is probably not the right fit for you just yet. You are welcome to look through the client results on this page.</p>
+        <!-- VSL off for now: <button class="cta" onclick="loadVSL(); document.getElementById('vsl').scrollIntoView({ behavior: 'smooth' });">WATCH THE FREE VIDEO</button> -->
       </div>
 
       <div class="q-step" data-q="out-age" data-end data-noback hidden>
         <p class="q-title">Thanks for being honest.</p>
-        <p class="q-text">Coaching is for people aged 18 or over, so we cannot book you a call. You are welcome to watch the free video on this page.</p>
-        <button class="cta" onclick="loadVSL(); document.getElementById('vsl').scrollIntoView({ behavior: 'smooth' });">WATCH THE FREE VIDEO</button>
+        <p class="q-text">Coaching is for people aged 18 or over, so we cannot book you a call. You are welcome to look through the client results on this page.</p>
+        <!-- VSL off for now: <button class="cta" onclick="loadVSL(); document.getElementById('vsl').scrollIntoView({ behavior: 'smooth' });">WATCH THE FREE VIDEO</button> -->
       </div>
     </div>
     <p class="cta-note">Free 30 minute call. No pressure, no obligation.</p>

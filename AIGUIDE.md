@@ -93,6 +93,7 @@ These were done deliberately to make the page load fast on mobile without losing
 
 ## Common edits, how to do them
 - Change the Calendly link: search for `calendly.com/kitaanreddy/30min` in `index.html` and replace every instance. It now appears only once, in the `openCalendly()` function in the JS.
+- Put the VSL back (taken off the page 2026-12-03, for now): in `index.html`, uncomment the `#vsl` block and the two WATCH THE FREE VIDEO buttons on the `out` and `out-age` quiz screens, and point those screens' text back at the free video.
 - Change the VSL video: replace `GHt5XMxYjeo` (the YouTube video ID) in the `loadVSL()` function, and regenerate `Assets/youtube_thumb.jpg` (see optimization 1 above).
 - Change the headline colours: edit the `.green` and `.red` spans inside the `<h1>`.
 - Add or remove a strength video: copy an existing `<video>` line and change the number, then generate its poster (see optimization 3). The first 8 show by default, the rest go inside `<div id="moreVideos">`.
